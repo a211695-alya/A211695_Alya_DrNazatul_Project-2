@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "117249137866",
+    "project_id": "lyadrive",
+    "storage_bucket": "lyadrive.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117249137866:android:56dc2c8445732c90c76833",
+        "android_client_info": {
+          "package_name": "com.example.a211695_docnazatulaini_lab5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcWGWbeMxgIXO9Y7AGLpERKb4WVl5X3xc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117249137866:android:453b07332a8824c8c76833",
+        "android_client_info": {
+          "package_name": "com.example.a211695_docnazatulaini_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcWGWbeMxgIXO9Y7AGLpERKb4WVl5X3xc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
